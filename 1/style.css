@@ -1,0 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@300&family=Oswald:wght@200;300&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+body {
+  font-family: rubik;
+  text-align: center;
+  background-color: rgb(236, 0, 0);
+  color: rgb(0, 0, 0);
+}
+.gambar {
+  display: flex;
+  margin-left: 200px;
+}
+img {
+  width: 550px;
+  height: 400px;
+}
+button {
+  position: absolute;
+  cursor: pointer;
+  left: 520px;
+  padding: 10px 30px;
+  transition: 0.5s;
+  margin-top: 50px;
+}
+a {
+  text-decoration: none;
+}
+.no {
+  margin-left: 300px;
+}
+.yes {
+  margin-right: 100px;
+}

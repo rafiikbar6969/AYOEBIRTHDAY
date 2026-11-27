@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="shortcut icon" type="image/png" href="img/favicon.png" />
+    <title>Happy Birthday!!! :)</title>
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    <!-- My Style -->
+    <link rel="stylesheet" href="./style/main.css" />
+</head>
+
+<body>
+
+    <audio class="song" loop autoplay>
+        <source src="./music/Glory Glory Manchester United.mp3">
+        </source>
+        Your browser isn't invited for super fun audio time.
+    </audio>
+
+    <div class="form-container">
+        <h1>Selamat Datang ~ ~</h1><br>
+
+
+        <!-- Step 1: Form Input Nama -->
+        <div id="step1" class="step-container pb-2 pt-2 active">
+            <h4>Masukin Nama Lu</h4>
+            <form id="verificationName">
+                <div class="form-group">
+                    <input type="text" class="form-control" id="nameInput" placeholder="Nama kamu..." required>
+                    <small id="error-message" class="form-text text-danger" style="display: none;">Ngetik Yang Bener</small>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Lanjutkan</button>
+            </form>
+        </div>
+    
+        <!-- Step 2: Form Pilih Jawaban Pacar Faisal -->
+        <div id="step2" class="step-container" style="display: none;">
+            <h4>Apakah Ini Ulang Tahun AYU Si Traveler ?</h4>
+            <form id="verification">
+                <div class="form-group">
+                    <select id="isPartner" class="form-control" required>
+                        <option value="" disabled selected>Pilih jawaban</option>
+                        <option value="yes">Iya</option>
+                        <option value="no">Bukan</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-success btn-block">Verifikasi</button>
+            </form>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="one">
+            <h1 class="one">
+                BUSET<br>
+                <span id="name">AKHIRNYA WAKTU YANG DITUNGGU DATENG JUGA<br><br>
+            </h1>
+            <p class="two" id="greetingText">TEMENAN LAMA TAPI GATAU ULANG TAHUN (LU GAKASITAU GUA)</p>
+            <img src="img/kaget.jpg" alt="">
+        </div>
+
+        <div class="three">
+            <p>SELAMAT ULANG TAHUN YA MANCHUNIAN (SUMPAH INI GUA SEARCH)</p>
+            <img src="img/wayne.jpg" alt="">
+        </div>
+
+        <div class="four">
+            <div class="text-box">
+                <!-- Left GIF -->
+                <img class="gif-left" src="./img/triplet-tung-tung-tung-sahur.gif" alt="Cute Gif Left">
+                
+                <!-- Chatbox Text -->
+                <p class="hbd-chatbox">
+                    SELAMAT ULANG TAHUN YA AYU MANCHUNIAN SI TRAVELER KEREN, GUA UDAH TEMENAN SAMA LU TAPI BARU TAU KALO ULANG TAHUN LU DI NOVEMBER AHHAHA SEMOGA BISA NGAJAK GUA TRAVEL BARENG (KE AMERIKA GANG GANG GANG TYPE SHIT) HADIAH BALI LU MASIH DI GUA BTW (SORRY KEMARIN GA SEMPET KETEMU) LAGIAN LU GAMAU DI JEMPUT PAKE SPEDA (SALAH GUA SI HAHAHA SORRY YAK)
+                </p>
+                
+                <!-- Right GIF -->
+                <img class="gif-right" src="./img/tung-tung-tung-sahur-dance.gif" alt="Cute Gif Right">
+                
+                <p class="fake-btn">Send</p>
+            </div>
+            <img class="wait" src="img/wait.jpg" alt="">
+        </div>
+        
+
+        <div class="five">
+            <p class="idea-1">AYU(GUA GATAU NAMA LENGKAP LU SUMPAH) ANEH SI TRAVELER YANG SUKA SINGKAT KATA</p>
+            <p class="idea-2">SLMT ULG THN Y SMG APPUN YNG LU PNGN BSA TRCPI ANJENG BAHASA LU SUSAH</p>
+            <p class="idea-3">
+                SAMA SEMOGA MU BISA MENANG BERTURUT TURUT DAN MENANG BALON DIOR APALAH ITU POKOKNYA BIAR LU SENENG AJA DEH (KARENA LU ULANG TAHUN AJA NI) SAMA SEMOGA GIGGS WAYNE ROONEY FERDINAN VAN DER SAR SAMA PARK JIK SUNG MAKIN KEREN DEH POKKNYA GUA CUMAN TAU ITU PEMAINNYA HAHA<br>
+                <strong>karena....</strong>
+                
+            </p>
+            <p class="idea-4"></p>
+            <p class="idea-5">
+                GLORY GLORY MAN UNITED ASSSEEK
+                <span>:)</span>
+            </p>
+            <p class="idea-6">
+                <span>sekali</span>
+                <span>lagi</span>
+            </p>
+        </div>
+
+        <div class="six">
+            <img src="img/AYU.jpg" alt="profile" class="profile-picture" id="imagePath" />
+            <img src="img/hat.svg" alt="hat" class="hat" />
+            <!-- <img src="img/hat.svg" alt="hat" class="hats text-end" /> -->
+            <div class="wish">
+                <h3 class="wish-hbd">HAPPY BIRTHDAY YAK!!</h3>
+                <h5 id="wishText">SEMOGA LU BISA MENGELILINGI DUNIA (AJAK GUA) UDAH ITU AJA DAH GUA GANGERTI BUAT KATA KATA</h5>
+            </div>
+        </div>
+
+        <div class="seven">
+            <div class="baloons">
+                <img src="img/ballon2.svg" alt="" />
+                <img src="img/ballon1.svg" alt="" />
+                <img src="img/ballon3.svg" alt="" />
+                <img src="img/ballon1.svg" alt="" />
+                <img src="img/ballon2.svg" alt="" />
+                <img src="img/ballon3.svg" alt="" />
+                <img src="img/ballon2.svg" alt="" />
+                <img src="img/ballon3.svg" alt="" />
+                <img src="img/ballon1.svg" alt="" />
+                <img src="img/ballon2.svg" alt="" />
+                <img src="img/ballon3.svg" alt="" />
+                <img src="img/ballon2.svg" alt="" />
+                <img src="img/ballon1.svg" alt="" />
+                <img src="img/ballon3.svg" alt="" />
+                <img src="img/ballon2.svg" alt="" />
+                <img src="img/ballon3.svg" alt="" />
+                <img src="img/ballon1.svg" alt="" />
+                <img src="img/ballon2.svg" alt="" />
+                <img src="img/ballon1.svg" alt="" />
+                <img src="img/ballon3.svg" alt="" />
+                <img src="img/ballon3.svg" alt="" />
+                <img src="img/ballon1.svg" alt="" />
+                <img src="img/ballon2.svg" alt="" />
+                <img src="img/ballon3.svg" alt="" />
+                <img src="img/ballon2.svg" alt="" />
+                <img src="img/ballon1.svg" alt="" />
+                <img src="img/ballon3.svg" alt="" />
+                <img src="img/ballon2.svg" alt="" />
+                <img src="img/ballon3.svg" alt="" />
+                <img src="img/ballon1.svg" alt="" />
+                <img src="img/ballon2.svg" alt="" />
+                <img src="img/ballon1.svg" alt="" />
+                <img src="img/ballon3.svg" alt="" />
+            </div>
+        </div>
+
+        <div class="eight">
+            <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="20" />
+            </svg>
+            <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="20" />
+            </svg>
+            <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="20" />
+            </svg>
+            <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="20" />
+            </svg>
+            <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="20" />
+            </svg>
+            <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="20" />
+            </svg>
+            <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="20" />
+            </svg>
+            <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="20" />
+            </svg>
+            <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="20" />
+            </svg>
+        </div>
+
+        <div class="nine">
+            <p>MASIH ADA LAGI SANTAI</p>
+            <p id="replay">KLIK <a href="../4/AYOEBIRTHDAY/1.opening/first/index.html">GUA</a> KALAU MAU LANJUT</p>
+            <p class="last-smile">;)</p>
+        </div>
+    </div>
+
+</body>
+<!-- Greensock -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+<!-- Sweetalert -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script type="application/javascript" src="./script/main.js"></script>
+
+</html>
